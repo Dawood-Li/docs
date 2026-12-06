@@ -1,0 +1,15 @@
+services:
+  docs:
+    build:
+      context: .
+      dockerfile: dockerfile
+    image: my-docs:latest
+    container_name: my-docs
+    ports:
+      - "80:80"
+
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128M

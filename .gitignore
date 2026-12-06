@@ -1,4 +1,4 @@
 node_modules
-package-lock.json
-.vitepress/cache/*
-docs/.vitepress/cache/*
+docs/.vitepress/dist
+docs/.vitepress/cache
+.DS_Store
