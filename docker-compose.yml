@@ -6,7 +6,11 @@ services:
     image: my-docs:latest
     container_name: my-docs
     ports:
-      - "80:80"
+      - "${DOCS_PORT:-80}:80"
+
+    environment:
+      NGINX_ENVSUBST_FILTER: NGINX_
+      NGINX_SERVER_NAME: ${SERVER_NAME:-_}
 
     deploy:
       resources:
