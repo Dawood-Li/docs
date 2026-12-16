@@ -8,11 +8,13 @@ export default defineConfig({
   // description: "DawoodLi's Public Documentations",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'VitePress', link: '/VitePress' },
-      // { text: 'Home', link: '/' },
-    //   { text: 'Examples', link: '/markdown-examples' }
-    ],
+    // nav: [
+    //      { text: 'Home', link: '/' },
+    //      { text: 'Examples', link: '/markdown-examples' }
+    // ],
+
+    nav: ['VitePress', 'TypeScript']
+        .map(item => ({ text: item, link: '/' + item })),
 
     // sidebar: [
     //   {

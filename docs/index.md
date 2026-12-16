@@ -10,9 +10,8 @@ hero:
     - theme: brand
       text: VitePress
       link: /VitePress/index.md
-    # - theme: alt
-    #   text: API Examples
-    #   link: /api-examples
-
+      
+    - theme: alt
+      text: TypeScript
+      link: /TypeScript/index.md
 ---
-
